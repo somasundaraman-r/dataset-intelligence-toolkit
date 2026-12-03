@@ -5,7 +5,7 @@ from scipy import stats
 
 def profile_dataset(df: pd.DataFrame) -> dict:
     """Generate a statistical and data-quality profile for a DataFrame."""
-    if df.empty:
+    if df.shape[0] == 0:
         raise ValueError("The uploaded dataset is empty.")
     if df.shape[1] == 0:
         raise ValueError("The uploaded dataset has no columns.")
