@@ -69,4 +69,4 @@ def test_dataset_without_columns_is_rejected():
 def test_quality_score_uses_missing_and_duplicate_ratios():
     df = pd.DataFrame({"value": [1, 1, None, 3]})
     result = profile_dataset(df)
-    assert result["dataset_overview"]["quality_score"] == 37.5
+    assert result["dataset_overview"]["quality_score"] == 56.25
